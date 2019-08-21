@@ -2,4 +2,4 @@
 
 > This is sample page 1.
 
-![](https://photos.app.goo.gl/tzxfyu7fRuQUUw5v7)
+[Image](https://photos.app.goo.gl/tzxfyu7fRuQUUw5v7)
