@@ -1,0 +1,1 @@
+This is sample footer. 2019®
